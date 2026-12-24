@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.1.12
+
+This version is all about speed. Pictures saved in 0.1.11 open as before.
+
+- **Swirl**, **Mirror**, **Flip**, **Mosaic**, **Kaleidoscope** and **Fractal** follow the
+  pointer more smoothly while you drag.
+- Zoomed far out, **Fill** and undoing a line drawn with **Segments** or **Curve** no longer
+  freeze the app for seconds. Placing stickers, **Recolor**, wet paint and moving **Everything**
+  pause far less there too.
+- On pictures with lots of strokes, pressing down with the eraser no longer pauses the app, and
+  neither does starting to move something.
+- **Fill**, stickers and lines bent with **Curve** keep up better while you drag.
+- The app uses much less memory while you draw a picture with lots of strokes.
+- Undoing right after a stroke doesn't wait for the stroke to finish. Going back many steps in a
+  row can take a moment to show.
+- Rectangles, triangles and polygons have a new, softer sound while you draw them.
+- **Move** picks up magic such as **Kaleidoscope** by the paint it left as it was, too.
+- Erasing on a picture whose oldest strokes were flattened to save memory cleans up properly,
+  including under magic.
+
 ## 0.1.11
 
 - A new **Life** brush in **Airbrushing**: paint that comes alive. Draw to sprinkle cells, and
