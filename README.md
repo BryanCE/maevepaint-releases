@@ -33,11 +33,17 @@ later.
 
 ### Windows
 
-Download `maevepaint.exe`. There's nothing to install, so put it anywhere and run it. It needs
-64-bit Windows 10 or 11.
+Download `maevepaint-setup.exe` and run it. It installs MaevePaint for you alone, so it doesn't ask
+for an admin's password, and puts it in the Start menu. It needs 64-bit Windows 10 or 11.
 
-The exe isn't code-signed, so the first time you run it Windows SmartScreen says "Windows
-protected your PC". Click **More info**, then **Run anyway**.
+The installer isn't code-signed, so when you run it Windows SmartScreen says "Windows protected
+your PC". Click **More info**, then **Run anyway**.
+
+To remove MaevePaint, uninstall it from Windows' Settings like any other app. Your pictures,
+settings and downloaded sets stay.
+
+`maevepaint.exe` is the app by itself, a bigger download with nothing to install. Put it in any
+folder of yours and run it.
 
 ## Coloring pages and stickers
 

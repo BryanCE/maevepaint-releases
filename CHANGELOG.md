@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.14
+
+- Windows has an installer, `maevepaint-setup.exe`. It's a much smaller download, and it puts
+  MaevePaint in the Start menu.
+
 ## 0.1.13
 
 This version is about speed and memory again. Pictures saved in 0.1.12 open as before.
