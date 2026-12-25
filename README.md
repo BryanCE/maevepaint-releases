@@ -16,8 +16,8 @@ more sets and updating the app.
 
 - **The app:** [latest release](https://github.com/BryanCE/maevepaint-releases/releases/latest)
 - **Coloring pages and stickers:** [picture and sticker library](https://github.com/BryanCE/maevepaint-releases/releases/tag/library).
-  The app downloads these for you from the grown-ups' window, so you only need this link to
-  see what's there.
+  The Windows installer and the app download these for you, so you only need this link to see
+  what's there.
 
 ### Linux Mint, Ubuntu and Debian
 
@@ -36,21 +36,29 @@ later.
 Download `maevepaint-setup.exe` and run it. It installs MaevePaint for you alone, so it doesn't ask
 for an admin's password, and puts it in the Start menu. It needs 64-bit Windows 10 or 11.
 
+The installer asks which stickers and coloring pages you want and downloads them as it installs.
+They all start checked, about 584 MB in all. Uncheck what you don't want, or click a group's name to
+pick single packs. If one can't download, MaevePaint still installs, and you can get it later from
+inside the app.
+
 The installer isn't code-signed, so when you run it Windows SmartScreen says "Windows protected
 your PC". Click **More info**, then **Run anyway**.
 
-To remove MaevePaint, uninstall it from Windows' Settings like any other app. Your pictures,
-settings and downloaded sets stay.
+To remove MaevePaint, uninstall it from Windows' Settings like any other app. It asks whether to
+delete the stickers and coloring pages it downloaded too. Your pictures and settings stay.
 
-`maevepaint.exe` is the app by itself, a bigger download with nothing to install. Put it in any
-folder of yours and run it.
+`maevepaint.exe` is there so version 0.1.14 and older can update themselves. To install
+MaevePaint, use `maevepaint-setup.exe`.
 
 ## Coloring pages and stickers
 
-The app starts with no picture or sticker sets, so the download stays small. To add some, open the
-grown-ups' window with the gear button at the top right or **File > Settings**. Go to the
-**Pictures** or **Stickers** page and click **Install** on the sets you want. They come from this
-repo's [picture and sticker
+On Windows you pick coloring pages and stickers in the installer. On Linux the app starts with
+none, so the download stays small. With no stickers yet, the **Stickers** tool has a **Get
+stickers** button that downloads them.
+
+To add more at any time, open the grown-ups' window with the gear button at the top right or
+**File > Settings**. Go to the **Pictures** or **Stickers** page and click **Install** on the sets
+you want. They come from this repo's [picture and sticker
 library](https://github.com/BryanCE/maevepaint-releases/releases/tag/library) release.
 
 The sets come from NASA, NOAA, the National Park Service, the USDA Forest Service, Wikimedia
@@ -63,7 +71,8 @@ row shows **Update**.
 
 **Check for updates** on the grown-ups' window's **Updates** page looks for a newer version.
 **Update** downloads it, installs it and restarts the app, so save the picture first with
-**File > Save**. On Linux it asks for your password to install the new package, and only a copy
+**File > Save**. On Windows it runs the new version's installer for you, which asks nothing and
+downloads no stickers or coloring pages. On Linux it asks for your password to install the new package, and only a copy
 installed from the `.deb` can update itself.
 
 ## Where things are saved

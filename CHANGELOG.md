@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.1.15
+
+- The Windows installer comes with a choice of stickers and coloring pages, sorted into groups
+  such as Space and flight, Ocean, and Animals and nature. They all start checked. Uncheck what
+  you don't want, or click a group's name to pick single packs. The installer downloads the ones
+  you leave checked, about 584 MB for all of them.
+- If there are no stickers yet, the **Stickers** tool has a **Get stickers** button that downloads
+  them right there.
+- Opening a topic in the new picture window shows its coloring pages right away. Before, it could
+  stay empty until you clicked or moved the mouse.
+- On Windows, updates from this version on run the installer for you. They don't download any
+  stickers or coloring pages again.
+- Uninstalling on Windows asks whether to delete the stickers and coloring pages MaevePaint
+  downloaded too. Your own pictures and settings stay either way.
+
 ## 0.1.14
 
 - Windows has an installer, `maevepaint-setup.exe`. It's a much smaller download, and it puts
