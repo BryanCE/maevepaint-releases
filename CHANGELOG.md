@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.1.13
+
+This version is about speed and memory again. Pictures saved in 0.1.12 open as before.
+
+- **Clear** can be undone for 30 seconds. After that the old picture is gone for good, and the
+  memory it took is free again.
+- The **Stickers** tool shows its topics right in the options, with no window over the picture.
+  Tap a topic to see its stickers, and **Categories** to go back to the topics.
+- **Move** always treats a sticker as its own thing. With **Touching** picked, a sticker no
+  longer brings along what it touches, and a drawing no longer brings along its stickers. Only
+  **Everything** moves them together.
+- Swiping with two hands no longer freezes the computer, mixes up strokes or loses the moment a
+  finger lifts.
+- With three or more fingers down, the page stops moving and drawing goes on.
+- A picture with lots of strokes and magic on it takes far less memory.
+- **Kaleidoscope**, wet paint, and moving stickers and strokes follow the pointer more smoothly.
+  Moving something over a **Kaleidoscope** keeps up better too.
+- **Fill**, **Move**, **Recolor** and **Inside the lines** no longer pause the app when you press
+  right after a stroke. The press waits for the stroke to finish, and **Undo** takes back a press
+  that's still waiting.
+- The app keeps undo steps on disk while it runs, so it can let go of them when the computer
+  runs low on memory. It deletes them when it closes.
+- If the app's window gets stuck for 30 seconds, the app closes itself, so it can't hold up the
+  computer. Anything not saved is lost.
+- On open paper, **Life** with **Fractal sprouts** on stops spreading sooner at the highest
+  **Room** settings, so it can't fill up the memory.
+- The arrow that shows there's more to scroll to sits still now.
+
 ## 0.1.12
 
 This version is all about speed. Pictures saved in 0.1.11 open as before.

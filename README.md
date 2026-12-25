@@ -5,7 +5,8 @@ whose cells grow by themselves, fills, a lasso that fills in the loop you draw, 
 curves, shapes and stickers, plus magic: blur, smudge, push, a
 kaleidoscope, a fractal, a mirror, flip, swirl and mosaic. Anything drawn can be moved,
 turned or set to play a move over and over. Everything makes a sound, and
-undo never runs out. Kids draw on blank paper or color in pages from the picture library.
+undo never runs out, except that **Clear** can only be undone for 30 seconds. Kids draw on
+blank paper or color in pages from the picture library.
 
 Grown-ups get a separate window with settings the child never sees: simple mode's big tiles or
 every tool, which picture and sticker sets show up, what each thing sounds like, downloading
@@ -67,6 +68,10 @@ lost when the app closes.
 
 Settings and downloaded sets go in `%APPDATA%\MaevePaint\data` on Windows and
 `~/.local/share/maevepaint` on Linux. The log file, `maevepaint.log`, is in the same folder.
+
+While it runs, the app keeps undo steps on disk, up to 2 GB, in
+`%LOCALAPPDATA%\MaevePaint\cache\spill` on Windows and `~/.cache/maevepaint/spill` on Linux. It
+deletes them when it closes, or the next time it starts if it crashed.
 
 None of it leaves your computer. [PRIVACY.md](PRIVACY.md) has the details.
 
