@@ -6,14 +6,21 @@
   such as Space and flight, Ocean, and Animals and nature. They all start checked. Uncheck what
   you don't want, or click a group's name to pick single packs. The installer downloads the ones
   you leave checked, about 584 MB for all of them.
+- Linux gets the same choice. The first time MaevePaint opens with no stickers or coloring pages
+  downloaded, a **Set up MaevePaint** window asks which ones you want, and whether to put an icon
+  on the desktop.
 - If there are no stickers yet, the **Stickers** tool has a **Get stickers** button that downloads
   them right there.
 - Opening a topic in the new picture window shows its coloring pages right away. Before, it could
   stay empty until you clicked or moved the mouse.
+- **Update** asks whether to save the picture first when it has changes that aren't saved. Before,
+  they were lost.
 - On Windows, updates from this version on run the installer for you. They don't download any
   stickers or coloring pages again.
 - Uninstalling on Windows asks whether to delete the stickers and coloring pages MaevePaint
   downloaded too. Your own pictures and settings stay either way.
+- Linux has an **Uninstall MaevePaint** window that asks the same. Right-click MaevePaint in the
+  menu to find it.
 
 ## 0.1.14
 

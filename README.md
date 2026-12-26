@@ -25,6 +25,17 @@ Download `maevepaint_<version>-1_amd64.deb` and double-click it, or run
 `sudo apt install ./maevepaint_<version>-1_amd64.deb`. MaevePaint then shows up in the menu under
 Graphics.
 
+The first time it opens, the **Set up MaevePaint** window asks which stickers and coloring pages
+you want. They all start checked, about 584 MB in all. Uncheck what you don't want, or click a
+group's name to pick single packs. It can put an icon on the desktop too. Click **Install** to
+download them, and MaevePaint opens when they're in. With no internet, click **Start MaevePaint**
+and get them later from inside the app.
+
+To remove MaevePaint, right-click it in the menu and pick **Uninstall MaevePaint**. It asks whether
+to delete the stickers and coloring pages it downloaded too, then for your password. Your pictures
+and settings stay. `sudo apt remove maevepaint` works as well, and leaves the stickers and coloring
+pages.
+
 It runs on Linux Mint 22 and newer, Ubuntu 24.04 and newer, and Debian 13. It needs an X11
 desktop. Linux Mint's Cinnamon is X11 out of the box.
 
@@ -52,8 +63,8 @@ MaevePaint, use `maevepaint-setup.exe`.
 
 ## Coloring pages and stickers
 
-On Windows you pick coloring pages and stickers in the installer. On Linux the app starts with
-none, so the download stays small. With no stickers yet, the **Stickers** tool has a **Get
+You pick coloring pages and stickers in the installer on Windows, and the first time the app opens
+on Linux. With no stickers yet, the **Stickers** tool has a **Get
 stickers** button that downloads them.
 
 To add more at any time, open the grown-ups' window with the gear button at the top right or
@@ -70,10 +81,10 @@ row shows **Update**.
 ## Updates
 
 **Check for updates** on the grown-ups' window's **Updates** page looks for a newer version.
-**Update** downloads it, installs it and restarts the app, so save the picture first with
-**File > Save**. On Windows it runs the new version's installer for you, which asks nothing and
-downloads no stickers or coloring pages. On Linux it asks for your password to install the new package, and only a copy
-installed from the `.deb` can update itself.
+**Update** downloads it, installs it and restarts the app. If the picture has changes that aren't
+saved, it asks whether to save them first. On Windows it runs the new version's installer for you,
+which downloads no stickers or coloring pages. On Linux it asks for your password to install the
+new package, and only a copy installed from the `.deb` can update itself.
 
 ## Where things are saved
 

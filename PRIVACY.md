@@ -14,6 +14,8 @@ MaevePaint goes online only for these, and only to this repo's releases on GitHu
 
 - **The Windows installer** downloads the stickers and coloring pages left checked in it from the
   `library` release. With none checked, it doesn't go online.
+- **Set up MaevePaint**, the window Linux shows the first time the app opens, reads the list of sets
+  from the same place and downloads the ones left checked.
 - **Get stickers**, a button the **Stickers** tool shows when there are no stickers yet, downloads
   a set of stickers from the same place.
 - **The Pictures and Stickers pages** of the grown-ups' window read the list of sets from there
