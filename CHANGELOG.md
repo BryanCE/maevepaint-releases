@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.1.16
+
+Four new tools to play with, in simple mode too. Pictures saved in 0.1.15 open as before.
+
+- **Splat** throws a blob of paint. Press to scoop up the paint under your finger, drag back like a
+  slingshot and let go. Pull further to throw it harder, or tap to plop it. Pick a few colors first
+  and they all go in.
+- **Sand** pours for as long as you hold, then falls and piles up on the lines you drew. Draw a bowl
+  to fill, or a ramp for it to slide down. It piles up and slips the way real sand does. You can
+  pour more, or draw with most brushes, while it's still falling.
+- **Marbles** roll across the picture when you flick them. They pick up the paint they roll through
+  and leave a trail. Flick a few and watch them all go.
+- **Slime** creeps out from where you drop it until you tap to stop it. It can creep as **Veins**,
+  **Lace** or **Worms**, and its size sets how thick it is. Drop a few blobs and they find each
+  other and join up.
+- With every tool showing, **Splat** has sliders for **Power**, **Spread**, **Drops**,
+  **Drop size** and **Drips**. **Sand** has **Flow**, **Grain size**, **Speed** and **Friction**.
+- Each new tool has its own sounds.
+
 ## 0.1.15
 
 - The Windows installer comes with a choice of stickers and coloring pages, sorted into groups

@@ -2,8 +2,9 @@
 
 A paint program for kids. It has pencils, inks, paint that blends, spray, chalk, living paint
 whose cells grow by themselves, fills, a lasso that fills in the loop you draw, lines and
-curves, shapes and stickers, plus magic: blur, smudge, push, a
-kaleidoscope, a fractal, a mirror, flip, swirl and mosaic. Anything drawn can be moved,
+curves, shapes and stickers. Kids can throw splats of paint, pour sand that piles up on their
+lines, roll marbles through the paint and drop slime that creeps. There's magic too: blur, smudge,
+push, a kaleidoscope, a fractal, a mirror, flip, swirl and mosaic. Anything drawn can be moved,
 turned or set to play a move over and over. Everything makes a sound, and
 undo never runs out, except that **Clear** can only be undone for 30 seconds. Kids draw on
 blank paper or color in pages from the picture library.
