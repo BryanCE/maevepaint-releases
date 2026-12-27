@@ -12,11 +12,12 @@ Four new tools to play with, in simple mode too. Pictures saved in 0.1.15 open a
   pour more, or draw with most brushes, while it's still falling.
 - **Marbles** roll across the picture when you flick them. They pick up the paint they roll through
   and leave a trail. Flick a few and watch them all go.
-- **Slime** creeps out from where you drop it until you tap to stop it. It can creep as **Veins**,
-  **Lace** or **Worms**, and its size sets how thick it is. Drop a few blobs and they find each
-  other and join up.
-- With every tool showing, **Splat** has sliders for **Power**, **Spread**, **Drops**,
-  **Drop size** and **Drips**. **Sand** has **Flow**, **Grain size**, **Speed** and **Friction**.
+- **Slime** creeps out from where you drop it until you tap to stop it. Drop a few blobs and they
+  find each other and join up.
+- Outside simple mode, the new tools have options too:
+  - **Splat** has sliders for **Power**, **Spread**, **Drops**, **Drop size** and **Drips**.
+  - **Sand** has sliders for **Flow**, **Grain size**, **Speed** and **Friction**.
+  - **Slime** creeps like **Veins**, **Lace** or **Worms**, and **Size** sets how thick it is.
 - Each new tool has its own sounds.
 
 ## 0.1.15
