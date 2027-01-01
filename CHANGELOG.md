@@ -2,9 +2,10 @@
 
 ## Unreleased
 
-**Sand** is faster, and **Splat** mixes with your paint. Pictures saved in 0.1.8 or newer open as
-before. The exception is a picture from 0.1.7 or older with a shape the **Fill** tool colored in. It
-opens the way it was before that shape was filled, or doesn't open at all.
+**Sand** is faster, and **Splat** mixes with your paint. Pictures started in 0.1.7 or newer open as
+before. The exception is a picture from 0.1.6 or older with a shape colored in by the old
+**Fill shape** tool, which 0.1.7 took out. It opens the way it was before that shape was filled, or
+doesn't open at all. Shapes colored in with **Fill** are fine.
 
 - **Sand** got a lot of work:
   - You can pour more while other sand is still falling, even with a different **Grain size** or
