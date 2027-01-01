@@ -1,5 +1,26 @@
 # Changelog
 
+## Unreleased
+
+**Sand** is faster, and **Splat** mixes with your paint. Pictures saved in 0.1.8 or newer open as
+before. The exception is a picture from 0.1.7 or older with a shape the **Fill** tool colored in. It
+opens the way it was before that shape was filled, or doesn't open at all.
+
+- **Sand** got a lot of work:
+  - You can pour more while other sand is still falling, even with a different **Grain size** or
+    other settings. Before, sand with a different **Grain size** had to wait.
+  - Big piles move faster.
+  - **Friction** holds grains in place. It no longer slows down the ones that slide.
+  - The finest sand is finer, and **Grain size** goes up to much bigger grains.
+  - On open paper, sand is as fine however far you're zoomed in or out.
+- **Splat** mixes with the paint it lands on. It no longer scoops up the paint under your finger
+  unless you ask it to.
+- Outside simple mode, **Splat** has two new options. **Mixing** sets how much it mixes with the
+  paint it lands on, and **Pick up from canvas** makes it scoop up paint when you press.
+- When marbles roll while sand is falling, **Undo** takes back only the newest marble.
+- **Fit** zooms out only as far as the other zoom buttons do. A drawing too big for that shows its
+  middle.
+
 ## 0.1.16
 
 Four new tools to play with, in simple mode too. Pictures saved in 0.1.15 open as before.
